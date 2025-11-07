@@ -5,7 +5,7 @@ Show Program info
 
 ARBuilder: The Arbitrum Expert AI Assistant By
 
-Ng Ju Peng
+DIEGO FLORES
 
 Funding Ask
 
@@ -17,19 +17,11 @@ Submitted on
 
 Milestones
 
-5
 
 Details
 
 ARBuilder is an open-source, AI-powered development assistant designed to help developers build across the entire Arbitrum ecosystem. ARBuilder acts as an expert code generator assistant for developers, enabling them to design, implement, and deploy applications that leverage Arbitrum’s unique features.
 
-Telegram
-
-@ngjupeng
-
-Twitter
-
-@bowbowzai0215
 
 What innovation or value will your project bring to Arbitrum? What previously unaddressed problems is it solving? Is the project introducing genuinely new mechanisms.
 
@@ -948,58 +940,6 @@ Education:
 
 BSc in Computer Science – Tsinghua University, China
 
-Ng Ju Peng
 
-Builder
-
-07 Nov
-
-This proposal was resubmitted
-
-Ng Ju Peng
-
-Builder
-
-07 Nov
-
-This proposal was resubmitted
-
-Ng Ju Peng
-
-Builder
-
-07 Nov
-
-This proposal was resubmitted
-
-Ng Ju Peng
-
-Builder
-
-07 Nov
-
-This proposal was resubmitted
-
-Ng Ju Peng
-
-Builder
-
-07 Nov
-
-This proposal was resubmitted
-
-Ng Ju Peng
-
-Builder
-
-07 Nov
-
-This proposal was resubmitted
-
-0xC6....c206
-
-Builder
-
-Type your comment here
 
 ARBuilder: The Arbitrum Expert AI Assistant
